@@ -1,57 +1,37 @@
 {
-  "updated": "2026-12-29 09:04 UTC",
+  "version": 2,
+  "updated": "2026-12-29 09:10 UTC",
   "items": [
     {
-      "title": "Pour trouver un logement, un couple distribue 500 lettres aux habitants de sa ville - Figaro Immobilier",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRlY2d0lITDJtOHNVU3ppNFJoVHVjSnRGOEZsMi1aTkhTQmlVRG9ZbWV6blQ2RWtzZlFsQ2dSazVxOC1QTnoycEE5YzdGWkMtanpHVmQ3R1NvT0Z6WWdnTEFWcDlWdEp6aS1mTDExdmQ4NGdhUVZ2WGk2Q1BhQXJYRnQ5M2hQa1h3dWwtNHhkdDhHUHdwZ3VfMkNiM09oMTNXbWpNb3FxUkk4elRPWkdYUVgwcjJIMmlLay1vVG0za2VvX1htYm5ORzZR?oc=5"
+      "title": "La Rochelle Agglo : feu vert au nouveau règlement pour freiner l’essor des locations de type Airbnb - Sud Ouest",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWTYzRlFuckl1dmZWT1JCYjZZeFBSZDJULXNDN2R6X0NiZ0d3T3FGTU5ndFlaYUZ4TUlRR0wyNTAzQUgzZlFmcnRxOFVJZDlHR3Rld1BxTktkQVNNcTJtamZkWjAweEhTMHl1TkhVZmEyVGNEQmJ5UjVGV3pmeHNpbkVZWGJsSnVxQ0RrQkVBUDNyRThGSmZJLTE2dFU5bkhFUXJGUXZsekZWRkxKUXU4cjlqRmgtLTdtUmNqNHljeV9ZY0NNQmJBbWg0clhBZVZDYnl4M1h0LU13VGU4RHpaYnBtMmNxQ2xqdll4M1FQOWJIdHNTdks4?oc=5",
+      "category": "information_marche",
+      "date": "Thu, 13 Nov 2025 08:00:00 GMT"
     },
     {
-      "title": "Logement étudiant à La Roche-sur-Yon : tarif, comparatif et contacts - Mes Allocs",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRSFE1aVBfVGdYU0xVUmpUWlRjR2RONHdyQTh0MjhlUFVoRkpqTncwUC1VQXpjT3V1cEdBMGh5WlhkQWphMzktZlo0OXFSS2FIcDVITHVhd2NQSF8taFA4TmtEUDJCVWpLSUNGUXN3QnrSAXBBVV95cUxQUUhRNWlQX1RnWFNMVVJqVFpUY0dkTjR3ckE4dDI4ZVBVaEZKak53MFAtVUF6Y091dXBHQTBoeVpYZEFqYTM5LWZaNDlxUkthSHA1SEx1YXdjUEhfLWhQOE5rRFAyQlVqS0lDRlFzd0J6?oc=5"
+      "title": "Crise du logement sur le littoral : à La Rochelle, Airbnb « déforme le marché » immobilier - lanouvellerepublique.fr",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdGhSZkxIby1IRVBZLVp0QzgxaVYzTkFnclJSMFVnemk5RG9WRzhZMk5lZHI2NXBHWDNwb0tzM1RqMEFyanJaVFFUWnU0czVsRzhxeWI0eGo3VGlCaTRSUWZvWHRyYUpUWlE3V29zNUJ0VTIyS295bTdiWTBkc1pid3M5cTV2WEZwUG10YXpKOW13UDZxVnFFdk5YZG1TQnhJT3RDbllwd0Z0NTdOY2JidE0waWpfQzRlQ09OYjlhQy1FLU9PYk5WcXhKVVh4endIamlv?oc=5",
+      "category": "information_marche",
+      "date": "Fri, 26 May 2023 07:00:00 GMT"
     },
     {
-      "title": "Campus de Montaury à Anglet : une rentrée sous le signe du développement de l’enseignement supérieur - Sud Ouest",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVnp0NzFlUG56eUxBY2xXOXZmTzRIWFpPZ2NWS3ZoWGRqbXRXa2ZCNXlMb0dqQ0ozS3E0MG5HLXBpeFJqVFQzZ1U3amdfOWF5dk5YS2p5MUdIUlNaNVB3b1V5Qjg5R0NtT3BuNUJTMDlQdTlUQlJWMjBTM1RKNlc5YnVhbDhBaTZtV2RpeVhZbW9meHkwWnNGRHMySlZvQmdBQ25JYzZ5TWVDUUxxVHU3Vmk1LTl5SGVLZ3BWSFNmZEszaTdTQk1qNnV4TEY3ODBHQkJzOTZzb3hsTGFSNVlldXo5MDlVV1pNZ0lnd056RUpoVGhLX2c?oc=5"
+      "title": "La Rochelle : ces locations à dix mois provoquent angoisses et perturbent le marché - Sud Ouest",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcFI0T1dvclEzdW5JbVhYQXlURktnMzZtTm5nRnZKbGlSa01YTjZXUFM4d2ZlMFFYZkF6QnVzMXNheEJXaHlyU2NtTXlyTldOMkU3aV8zU3Z4S1M4NW03U1RWRVRRc25zcF9HbFpiMl96TFprOTRMakJiaUlZWFF0SjdNS2ZlZnpPOG51WmtTenJxMGdzckxKRzBwUXVkZTdLRU4zOXN1V1FOTVFIZlk5a19xUmQtQXN4R3ljNzZRWFdrMExOTjVocGhDSnVyWEhaZWI5QnhPY3Q4eHMxRkFleDdB?oc=5",
+      "category": "information_marche",
+      "date": "Thu, 21 Aug 2025 07:00:00 GMT"
     },
     {
-      "title": "« La paroisse doit être attentive aux réalités précaires » - Ré à la Hune",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZWdJOWtZX3lkWXlLQmV2SjU2dlJ1R2ZicXFfMHQ5QWNBS3BsMXR3UldxdUhEVWtuTjhsbUo5RXVrclFzZ01Idm1nNnBZYldudU9TNndIVllvQnFQMEE4RWZ2Ui1Od04yZEp4WXp5UFVLQUtaMFFib0pkZTktQUkyc3RvWllMcEE?oc=5"
+      "title": "« Contre les vices cachés d’une location », cet étudiant rochelais invente une application - La Rochelle info",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZU1RdXZvaGZxb1BITmY4cmtDMjVRRW4yR3ZCd3FUMzQ0QUVaU1ZoWWxZRGhlQ2pPOXRMaW9NTlphc0pqMnpxTGQtaG5HeTM3Rl9laGQ0eWIwMnQ2VUhEdHFpZGVfSnNydWR1LXlQWEhMekNiVDBwSC1WazFWbG9JbF9uSEQ4Y2s?oc=5",
+      "category": "information_marche",
+      "date": "Mon, 05 Oct 2026 07:00:00 GMT"
     },
     {
-      "title": "Le casse-tête de l'attribution des logements sociaux à La Rochelle et son agglomération - ici.fr",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbldhdjF5NlFfTVNfeUFVbExtQ0NvZzZyYlJkRy0wVDUyeGR5QjBBOWxWMDF0MUk0a1k3N3YyZ0ZEekVMaHZCV190UEY2am83SG5KUVlvblVSTnVRNlhRVFF0U2JpMzgwRGpJVHIzZ3VVVWI0Rmc3SHhPRFZXTmdtakVXakw3ZTNUQWxWRGRNX0FmVDBtelhoRTg2ekN4ZkhVVjRFdmI1ZXhvT1JwV01yWkxENWx3SmJlSS0tVlFtU2ZBdjdmTGRqaDdBcTF4WDV2QVE?oc=5"
-    },
-    {
-      "title": "La Rochelle : Une rentrée universitaire qui se marie mal au tourisme - Sud Ouest",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQemdRVWh3QTdMRHFhMDhfSWlVZmhEbERWVFdwT09ibGVIbFpIT3ZNa0RsNWNnU2kxU0JmUTRGZUhLR0pZd21SRGVkaXFCU2FmQnFaeTF3UU1pdU5yTlk2b0lzR1A4WGtEX05VTkxtR3FCQlNLRmpzeFd3bXkxRlhlZ3RwMTZzYWVBR0NDSlNPWlFNamhsYUhNUFprVEo3RG9IdndET0phSXJ4SWVXZ2RpME5mVGZRYTVOaWlmQms3d3BLS1B4Z1FicW9tcXd6UQ?oc=5"
-    },
-    {
-      "title": "Patrick Delarue est le nouveau directeur de l’Ehpad, au Poiré-sur-Vie - Ouest-France",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNcXRfRzdwQ0tiNWpoWXk5Z1FseHdsOEdFU1dNRVBMQWUzQXFCLVk0QXA5QkZ5aUY5Ym8tNS15VTBsVklacENFX29VQW90SEhXaW9xVkF3aGJaTmg0UHM2X01CSmxlc1hjempLaFpDSnl0eE93bW1kelVSR2VFaDJwakNTNjFNbTEwcWtRU1llNUlHR2o0d2trcjg2TUxVUVFVMHc0aU9WMngyUVhlUFVKRnMzeUpTYTBRaFczRWVQb0VRMG5NQzdCaUlMNmQtLTVKcnRULS1ldWhrOW05bmo3VkZiQWRHRFVOTkxwc0VwejdJeXdlMy1ud1lkZDloQUMxcEE?oc=5"
-    },
-    {
-      "title": "Logement des saisonniers : à Libourne, à peine ouverte, la résidence hôtelière est déjà remplie - Sud Ouest",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT1dJVHBuN2tvcnpmSHhobVFtaGlsOUtNZWhDc3M1Vm9jRmZsdnFSSmU2UWE2OUlQZ1ZwN2hpYXBBeVRua1lWSExnZHlEc1NhTzBmQ3N5UG5HRjY3cFpmLXpRRVF0ZzllajREVXZLaV8xR1ZmMFBmb1FuSUVoNU5hV1VUZllZeUgyeFNMbFg5VEdNU3NhZDVZVnowVTdockxMLWZDY2xQNE5heHJHWWpNRklBMEctZnVTcU03ZllOWGd4WG1vN1U1eVdsNjdWdXRLbFJmRHVUeW54ckJsOUE?oc=5"
-    },
-    {
-      "title": "Le bateau russe le Shtandart de retour à La Rochelle, après quelques remous - ici.fr",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcjdZX2ZKakI0MXRCNEl3SjhHb0NodHRPeTRxdEM2cUJ3QWsxbFR0NDBNam5QN3kxekxDMno4ZV82dmI3VmgwRzZZWDgwRHcyTGV1clVzdk91d3dwMjAwcFBPS0ZwRVJSS29uNXRkcExONEc0TjdSWTJlRjI4Nk5pNkY0ZFZNdzVJVFFaSVRZZDA0WmM0ZHpwRVdMTW9UdHRPaFoybENTLXdQUFBULXU2Yy1iODhpU3N2blNKZGtIa1oxZDlMVS1vUlUtRlQ5WFlGZEdlTXR3?oc=5"
-    },
-    {
-      "title": "Incendie en Gironde : la communauté de communes de Blaye s’organise pour héberger les sinistrés - Sud Ouest",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQeWhBdE5LZjRfaGFWcVk2eUxMcEdVblJrV25jZzVDWUJNMml3QmRGbzZpRnpiWnN0S2k1MERXNHNZcHdtYW15YVd4cTlhTjJteFhTSzVPR1VaVEFRYTFIXzc5YXF0Rk80V2xSZWVUQzFWNVRwcXR5WFJabzczdTUyNGt5QXZITGpOOVM5ajFKd0F2dU5oVUc5WkNoZUMtU1pMTThFaURsRThSZ0x0THdvLTRKNmVlaWxhYWNzdGYzQzAxa2Ytam1vbVJ1TDFCWlZ2V1hKNDFFSVh2WHE5QjlnNjRTZGZPejRybXVxMC0wNGdlUEJ5c19TNmZVckotZXE5MnRqNA?oc=5"
-    },
-    {
-      "title": "Saintes et La Tremblade : un guitariste virtuose joue pour Cent pour un toit - Sud Ouest",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVWFZd1Bnem1sR0hDcHF4V21LTVJPTDJFbDZNdVZDNTE1enZQeV83cWpRVkVSM011WE9zTzRHQ0V1NjlqVTFYOVd1MDBQVDBRd0t1amdtZUt4TU1JNzY5UGtBNkh2TmZNZkJ5akROYldXNkx0NUotYlgwQlkwWUFUWTU5bVl5NGhzS1otNkJ3X29MeXN6LWlKYnlnOEk3UTY4NGhfT1cxaHc0Mnd1R3ZSUmUwUnB5NG9ia3VKUEZTSnIwNW81RjJiam4tZldTZ2ZaWjNV?oc=5"
-    },
-    {
-      "title": "Marmande : au cœur du centre d'hébergement et de réinsertion sociale - Sud Ouest",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ253b2pzSFI4c2gwZ0dyYmVNbmgzSUNfSk5OTVJCRmltRUtWZ3o4VllMTDhsTy1SX2hPOXhHbG5ZS1BnWTlnck05eVl3VXY1NkNocDlMdEF1alFhTWxRZGVTVVhIV1R2NjhFdUwxT2NWVWNPY2lhWWtqdjVNamhrNzhLeVdJUDlKVnV3TUtscnhjN0hoaU1FVm5KLUJWaTRYdGhLQ3l0RkpKUi1BWkdPcVNZQk5XRjBhM3VOVGdGWUIyX1puM2c?oc=5"
-    },
-    {
-      "title": "La résidence Lucie-Aubrac ouvre ses portes - Sud Ouest",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbTJBSmRfZkFUZGp0WjZxVlBpdXU1eTVNWHNRdkwzbkV6Y0ltYlk0VkYyZGJIeEVudWFGM3NuTjdQQm9UWWZsRnc0SFhsSzRTeFh1U1hkU1NrYmU3NW1ieXhNeENGdkRjU0hhTl9nMkFqdFRYamZrSHJKMGlJZG9MYVFnNU1nUTFTV05aV0xxNTZQOEwzUjF1ZUNn?oc=5"
+      "title": "Sur l’île de Ré, des maisons T3 et T4 à 217 000 € et 249 000 € - La Rochelle info",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUEFiS0pJX0xjZ2tTeTVvTGxzY1ExWXpoSlo2ZHl5SWdsc3ZLczRKcW9FSE9IQ21yRTRCU3EwRHZMQXBTOWxTaExEMEdMYTNuQmlJU2JhN2RnYTJNMXQ5ejZlSVNVUWpOTHdHd3FyWEFrUm4zZlhYNW9aWlhfLWk0ek9mV0JCTDZvUlVlSA?oc=5",
+      "category": "information_marche",
+      "date": "Thu, 02 Jan 2025 08:00:00 GMT"
     }
-  ]
+  ],
+  "errors": []
 }
