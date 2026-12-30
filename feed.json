@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-30 05:05 UTC",
+  "updated": "2026-12-30 07:17 UTC",
   "items": [
     {
       "title": "À la Rochelle, agglomération, région et France Travail testent un \"Dites-le nous une fois\" pour faciliter les embauches - AEF info",
@@ -101,17 +101,28 @@
       "source": "Google Actualités (recherche publique)"
     },
     {
+      "title": "Comment Kyun Thibaut veut implanter la medtech sur le territoire rochelais - Placéco",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYW1talhRM0xqQWJWUUVjWG9KRkt5S3VQVHlLS0JIZUNOZlN4YnlrQ1p0M0FFenNwZUpLYU9ZNkNLUGNoaVZIUEgySlIxMFdfUWJjc25SSjFTVkg4WEJaRk5lYkZPT3ZKVC1iVVpqTFprcGhHNUE5cW50QnZTekRMN1ZOS3RmUXBEZjhfbmhBRGFBTW85d0F0T0FJQ0hXWDl6VVYtemVJZnVicHA1LUJxeENnMkNQc2ItN1Y5dlduN1lnTS1yU25CdG05S082NDEzVzJsUlFR?oc=5",
+      "date": "Tue, 03 Mar 2026 08:00:00 GMT",
+      "category": "Événements",
+      "source": "Google Actualités (recherche publique)"
+    },
+    {
       "title": "Lagord accueille la glaciologue Heidi Sevestre pour une conférence inspirante - Placéco",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd2llbl9rcmlWaElvdTkySllMNGFBUjZVODNTY0V5UkttbTg4bk54bnpOMVljeDFzbURqOWdvbEU4Vkh3Nm5lcGNLRmZOb25tdkZDQmVMcWp3TzZLdl93XzhMaEFDTkVyMk16VWhYQ2pPUUdwNmNkd2FUWGt6cmwyQTVQY21KcF81c3hqemlFdFFsZHdPU0l1cllIV05VRE1UUXE1a29Zbkx6ZlZ0NWdVSHZNN2lGNE5YMDRLSFlLRklPUDNFSTF2UlhEUUtHQjhhVDZtT19vZnZQLXRS?oc=5",
       "date": "Thu, 18 Sep 2025 07:00:00 GMT",
       "category": "Événements",
       "source": "Google Actualités (recherche publique)"
+    },
+    {
+      "title": "VIDÉO : À La Rochelle, Tribord Sailing Lab ouvre un hub d’innovation nautique pour les professionnels - Placéco",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNk1HTW1mbTd5NjRmbG12VWk4aS11eUJWNFBacDFhZGZHSk13VVpIaDMyOEF5NGlrYUhhbjJjdzM4QmdDVVpNOG0tUkQ0dFRFUzFyV3VqeTNkOG1iNTl2VXA3Yk00NUd1VDZKVjYyQmltaUV6U1NQanlDbm1CRlZPNnFoZ1ZWZlNZaVFHUTZkV3ZYLUQ0TnNLand6VXlaYXF0cDlVN2RObHl1VFJSTEJiRk1pNF9vWVpfTUtyX2N2N1hSV011M2RFS05wQ0trNWZoUVh6X00wQkVKLVdaNmpEaG52RlhCV3ItUkZnWmJR?oc=5",
+      "date": "Tue, 01 Sep 2026 07:00:00 GMT",
+      "category": "Événements",
+      "source": "Google Actualités (recherche publique)"
     }
   ],
-  "errors": [
-    "Demandes: HTTPError",
-    "Mobilité professionnelle: HTTPError"
-  ],
+  "errors": [],
   "sources_connected": [
     "Google Actualités RSS"
   ],
