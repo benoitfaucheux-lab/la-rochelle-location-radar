@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-30 14:59 UTC",
+  "updated": "2026-12-30 16:55 UTC",
   "items": [
     {
       "title": "À la Rochelle, agglomération, région et France Travail testent un \"Dites-le nous une fois\" pour faciliter les embauches - AEF info",
@@ -106,11 +106,16 @@
       "date": "Thu, 18 Sep 2025 07:00:00 GMT",
       "category": "Événements",
       "source": "Google Actualités (recherche publique)"
+    },
+    {
+      "title": "VIDÉO : À La Rochelle, Tribord Sailing Lab ouvre un hub d’innovation nautique pour les professionnels - Placéco",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNk1HTW1mbTd5NjRmbG12VWk4aS11eUJWNFBacDFhZGZHSk13VVpIaDMyOEF5NGlrYUhhbjJjdzM4QmdDVVpNOG0tUkQ0dFRFUzFyV3VqeTNkOG1iNTl2VXA3Yk00NUd1VDZKVjYyQmltaUV6U1NQanlDbm1CRlZPNnFoZ1ZWZlNZaVFHUTZkV3ZYLUQ0TnNLand6VXlaYXF0cDlVN2RObHl1VFJSTEJiRk1pNF9vWVpfTUtyX2N2N1hSV011M2RFS05wQ0trNWZoUVh6X00wQkVKLVdaNmpEaG52RlhCV3ItUkZnWmJR?oc=5",
+      "date": "Tue, 01 Sep 2026 07:00:00 GMT",
+      "category": "Événements",
+      "source": "Google Actualités (recherche publique)"
     }
   ],
-  "errors": [
-    "Demandes: HTTPError"
-  ],
+  "errors": [],
   "sources_connected": [
     "Google Actualités RSS"
   ],
