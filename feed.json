@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-31 13:03 UTC",
+  "updated": "2026-12-31 14:59 UTC",
   "items": [
     {
       "title": "À la Rochelle, agglomération, région et France Travail testent un \"Dites-le nous une fois\" pour faciliter les embauches - AEF info",
@@ -122,7 +122,10 @@
       "source": "Google Actualités (recherche publique)"
     }
   ],
-  "errors": [],
+  "errors": [
+    "Demandes: HTTPError",
+    "Mobilité professionnelle: HTTPError"
+  ],
   "sources_connected": [
     "Google Actualités RSS"
   ],
