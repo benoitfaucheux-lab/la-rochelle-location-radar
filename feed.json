@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-31 14:59 UTC",
+  "updated": "2026-12-31 16:57 UTC",
   "items": [
     {
       "title": "À la Rochelle, agglomération, région et France Travail testent un \"Dites-le nous une fois\" pour faciliter les embauches - AEF info",
@@ -80,13 +80,6 @@
       "source": "Google Actualités (recherche publique)"
     },
     {
-      "title": "La Rochelle accueillera les Journées de l’agroalimentaire, carrefour de l’innovation et du business - Placéco",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOYng1cVFDVHN4aU9GWFdiS1k0dDNFSEVHMW9KdmEyMjZVRENqTnItYzZWQ3czNm1BNUlSdzRmOGhYZDNyYnBQZ1Z2RzJYcE9QcXFPaHd0bGd1NGVBM1ZudGhNaWkwdXIycFliVGFlcTkzM3h1TVlvUUctWEVPS0ZFN0dSZUxhYmhSbk5wVGdOR2hvSHY2TkJNS2tRYk96SkVHaDM4cDYyUTFiTW1vay1ibDdPdFV0eEx4NHNwQ2NpbzVKOVNtWU5oUU5FYWxJRUd1Y010RGFYakpEUVRMVlJzaFpNQkZTSzByQWVaNjY1TkY0ZE5h?oc=5",
-      "date": "Thu, 02 Apr 2026 07:00:00 GMT",
-      "category": "Événements",
-      "source": "Google Actualités (recherche publique)"
-    },
-    {
       "title": "Passerelle - Le Salon des lycéens et des étudiants à La Rochelle 2026 : dates, horaires, tarifs, exposants - jds.fr",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVGhDdzZ6RDNRRmNienNpVmhyRTBmMUE4X19zWkZ1NlVuWklFdWo4dFNzclNhZTRHd2F3LVl4UHZ5XzdReU4wZHczaWxhRFhMVVh4TW5RWTNzODlpc3FaSnlhRlNkTTV6VEctWXM5OGpEZ1NHeVh6VzdmYWxCUHpKYTBDaWJ4OV9tOUlfbkxBdmF0a2luMWNQMUh1Q0pFbG5YbFpIRjdIb1ZkNGh1djI4eng4X3dfZDNuNUxBdnNUZGo5U0ZuOWc?oc=5",
       "date": "Wed, 29 Jul 2026 16:03:56 GMT",
@@ -122,10 +115,7 @@
       "source": "Google Actualités (recherche publique)"
     }
   ],
-  "errors": [
-    "Demandes: HTTPError",
-    "Mobilité professionnelle: HTTPError"
-  ],
+  "errors": [],
   "sources_connected": [
     "Google Actualités RSS"
   ],
