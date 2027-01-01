@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2027-01-01 10:55 UTC",
+  "updated": "2027-01-01 13:02 UTC",
   "items": [
     {
       "title": "À la Rochelle, agglomération, région et France Travail testent un \"Dites-le nous une fois\" pour faciliter les embauches - AEF info",
@@ -45,23 +45,16 @@
       "source": "Google Actualités (recherche publique)"
     },
     {
-      "title": "Yélo fait évoluer ses abonnements jeunes et scolaires ! - La Rochelle Agglo",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb2s4SDBnMDRFaUtwa1RNcmhKUDV2Zy1LMnpXVU1ZdS1rQVdxLWpOekR2ek9sOXZFbUwwc3NpM0V5SEhqNjlDR2twTUVLN3hzenYyTFczTkRXSmh4SVo4dE9EakVQT2h4OVZsLVhhNExsNE85S292UGlQWWNFWTFVX2s3S2w5N0liNzV2MldERUNOdw?oc=5",
-      "date": "Mon, 18 Jul 2022 07:00:00 GMT",
-      "category": "Saisonniers / étudiants",
+      "title": "Résolution, l'évènement RSE à ne pas manquer à La Rochelle - Placéco",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS2xhQ1hPemxSb3hBSmc3MFU1TVhEZ053bnh0TGFHVWxlejA3Sk9Ua1RJTENNOU13blA2UGM4cG5sXzg3X1ZySlhXNV85NEdlS0VaT0s1d0ZUSkZmcDJPTE5YYW5seU9ZTXBmRC1jd2pYNldPMFdhblVhd25DVnFCWjJqVVNZX2xkQlp4QS1xQzFBODI0RXphbVVvWHAtVTBMT0Y4OUlGMGZKNUtiR0dLZkxJV1FXdk1OaTY4MXF5WEw?oc=5",
+      "date": "Tue, 08 Sep 2026 07:00:00 GMT",
+      "category": "Événements",
       "source": "Google Actualités (recherche publique)"
     },
     {
       "title": "Grand Pavois 2027 : salon nautique à flot de La Rochelle - jds.fr",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMFNmWTBkUFgwaWJ6YlRDUFRUNUNnTGkyemxlclQ5RGtDQkpDMWJ5VHNHQm9xd2p2N3lTZnhPTXF1RkswMmpuaHg3WjMwNVBZSmhoSWdQVF9OMlp4Y2xJM0lYUXl2Yms5cWFCRVFLYVEtZmp4NXBXeGxqTWFrY2l5X045WQ?oc=5",
       "date": "Wed, 30 Sep 2026 22:07:20 GMT",
-      "category": "Événements",
-      "source": "Google Actualités (recherche publique)"
-    },
-    {
-      "title": "Résolution, l'évènement RSE à ne pas manquer à La Rochelle - Placéco",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS2xhQ1hPemxSb3hBSmc3MFU1TVhEZ053bnh0TGFHVWxlejA3Sk9Ua1RJTENNOU13blA2UGM4cG5sXzg3X1ZySlhXNV85NEdlS0VaT0s1d0ZUSkZmcDJPTE5YYW5seU9ZTXBmRC1jd2pYNldPMFdhblVhd25DVnFCWjJqVVNZX2xkQlp4QS1xQzFBODI0RXphbVVvWHAtVTBMT0Y4OUlGMGZKNUtiR0dLZkxJV1FXdk1OaTY4MXF5WEw?oc=5",
-      "date": "Tue, 08 Sep 2026 07:00:00 GMT",
       "category": "Événements",
       "source": "Google Actualités (recherche publique)"
     },
@@ -115,7 +108,9 @@
       "source": "Google Actualités (recherche publique)"
     }
   ],
-  "errors": [],
+  "errors": [
+    "Saisonniers / étudiants: HTTPError"
+  ],
   "sources_connected": [
     "Google Actualités RSS"
   ],
