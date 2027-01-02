@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2027-01-02 12:56 UTC",
+  "updated": "2027-01-02 14:44 UTC",
   "items": [
     {
       "title": "À la Rochelle, agglomération, région et France Travail testent un \"Dites-le nous une fois\" pour faciliter les embauches - AEF info",
@@ -13,34 +13,6 @@
       "title": "Maxime Bono ne se représente pas à La Rochelle - Charente Libre",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRjNZLWVnc3RKR3J5NjFUUEgyMEdoMmZoRjZoMEJ2M1lWS0lKbFBFa05LaWp3MU9zYWlRZ1JMR3RhRXNPbFZvdmhndnFkUkNxclhpRU9keE9mYkFXTmk5Nm1YNHRWSjBzemdsVkhqQXZqOVphQlVYRExaMzB4Tl9ObkFfb2s3akFTQ1NIb0hydnFNQXl4eU5sR3BUQ1d6TTY5V0VFYjRGWS1acDNIa2c?oc=5",
       "date": "Fri, 10 May 2013 07:00:00 GMT",
-      "category": "Entreprises",
-      "source": "Google Actualités (recherche publique)"
-    },
-    {
-      "title": "Yan Ropert-Coudert, nouveau directeur par intérim de l’IPEV - La Rochelle Université",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONTg5WHNkSGhDOXdOZ2luODFha2dKWHJQS3I3S0pUQW1iSUJXV21NNThJcS0zUjVFVk5QTTF1MlBINmxUWDZYQS1PUm1NRmZyVHMwWTNLNW9IcmpWQTVGdVJuTlFvNWdxM3d5S3IwSk95anZtQkhIU1JlRW1URnd5eVAzbElITHJoYmFTNk4wZDQzWTRnSncyNlFmam5HRkxzLUE?oc=5",
-      "date": "Thu, 31 Mar 2022 07:00:00 GMT",
-      "category": "Entreprises",
-      "source": "Google Actualités (recherche publique)"
-    },
-    {
-      "title": "Fondation La Rochelle Université : « Nous sommes un point de connexion entre le public et le privé » - Placéco",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVEE5Q2N1R2pUM3NqYktkTVdHYzVUQjRDVnoxR085X1BMZGt1dXlCUDk5UHRVN1BzZE5tdXdoV0FlMUhrcEdPTGxVdmp0eklIX1JoUW52TkNZOWVjQXl4cGJsc0h3M3pNQ3NCd3IzdmZTTjRmb1AwS0M4VlpXdU11SGFOZ0tJUG9tSlZxXzBmSW5jYXN5QlJZY0xJMGs3UTBmLUVwTDFuLVpnRUNNTk1veHA5ZDBrN0w0QlZqc19HY0FJcDVZMEsxUnRLNndha3htT3Jpa0hXWDNvUVVzQVZyb0JIMDluMS1Gb09ITF9sNVRvUQ?oc=5",
-      "date": "Thu, 20 Jul 2023 07:00:00 GMT",
-      "category": "Entreprises",
-      "source": "Google Actualités (recherche publique)"
-    },
-    {
-      "title": "Les coopérations internationales - La Rochelle Agglo",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vSkZGN3YtRFpnODMzZXVPZFVzNW5xUnBpRWlLeEFJMm83TkNnN1pPQnl4cnJTd2JaU1RyTFlxbmdVZnFTRXBiZ2FWS2JoN0Q2dVBiVUhhWkpNS1c5bGlObm1YejZGam1uYS1NZjFVRmlKaEFw?oc=5",
-      "date": "Thu, 08 Feb 2018 23:33:42 GMT",
-      "category": "Entreprises",
-      "source": "Google Actualités (recherche publique)"
-    },
-    {
-      "title": "\"La Rochelle business school veut être l’école des territoires\" (Bruno Neil, DG d'Excelia Group) - AEF info",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT0lyTW9zalVPQWtORkdKaHlIQWlrMG1Jb2FhaHN3UjBHeUFsZm10bzVVZjZ0RzM3TjIwYUxmRUVjY3RGMkp4OExwZzJIRzhkb0JtX2pJZWZtbmRoaElxN2lKVHJzMHFELWMxdm4tUnVvNGYzM1hKZ1ItaWVYTW9mNS1vdEJocnRqT0Y2LTljWUVWRzBnN1B5bXpiUG1OVWpfQ0J2MVBFNTdRcG0zc0ROaVZuNzBFQWpacEZHTzIwVTlHZEpCOVE?oc=5",
-      "date": "Fri, 13 Sep 2019 07:00:00 GMT",
       "category": "Entreprises",
       "source": "Google Actualités (recherche publique)"
     },
@@ -116,7 +88,7 @@
     }
   ],
   "errors": [
-    "Mobilité professionnelle: HTTPError"
+    "Entreprises: HTTPError"
   ],
   "sources_connected": [
     "Google Actualités RSS"
